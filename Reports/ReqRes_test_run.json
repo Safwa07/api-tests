@@ -1,0 +1,176 @@
+{
+	"id": "8f0ca738-f403-47e7-8e55-6279072579a0",
+	"name": "New Collection",
+	"timestamp": "2026-03-30T09:10:57.333Z",
+	"collection_id": "50846659-e6f80c26-dced-4ae7-9bfa-361d1a2f13ef",
+	"folder_id": 0,
+	"environment_id": "50846659-36fb8796-9d41-421c-bf87-bbbd10ea15bb",
+	"totalPass": 28,
+	"delay": 0,
+	"persist": true,
+	"status": "finished",
+	"startedAt": "2026-03-30T09:10:55.860Z",
+	"totalFail": 0,
+	"results": [
+		{
+			"id": "d0bbabf4-1911-4b1c-bb63-c3182258d3ec",
+			"name": "GET Users",
+			"url": "https://reqres.in/api/users?page=2",
+			"time": 126,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Response time is less than 2s": true,
+				"Response body is not empty": true,
+				"Data array exists": true,
+				"Page number is correct": true,
+				"Users list is not empty": true,
+				"Each user has required fields": true,
+				"Each user has valid structure": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 2,
+					"fail": 0
+				},
+				"Response time is less than 2s": {
+					"pass": 2,
+					"fail": 0
+				},
+				"Response body is not empty": {
+					"pass": 2,
+					"fail": 0
+				},
+				"Data array exists": {
+					"pass": 2,
+					"fail": 0
+				},
+				"Page number is correct": {
+					"pass": 2,
+					"fail": 0
+				},
+				"Users list is not empty": {
+					"pass": 2,
+					"fail": 0
+				},
+				"Each user has required fields": {
+					"pass": 2,
+					"fail": 0
+				},
+				"Each user has valid structure": {
+					"pass": 2,
+					"fail": 0
+				}
+			},
+			"times": [
+				320,
+				126
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Response time is less than 2s": true,
+					"Response body is not empty": true,
+					"Data array exists": true,
+					"Page number is correct": true,
+					"Users list is not empty": true,
+					"Each user has required fields": true,
+					"Each user has valid structure": true
+				},
+				{
+					"Status code is 200": true,
+					"Response time is less than 2s": true,
+					"Response body is not empty": true,
+					"Data array exists": true,
+					"Page number is correct": true,
+					"Users list is not empty": true,
+					"Each user has required fields": true,
+					"Each user has valid structure": true
+				}
+			]
+		},
+		{
+			"id": "61debdc9-8dd1-4d5e-88b7-eadc933202c5",
+			"name": "Create User",
+			"url": "https://reqres.in/api/users",
+			"time": 142,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"Status code is 201": true,
+				"Response time is less than 2s": true,
+				"Name matches request body": true,
+				"Job matches request body": true,
+				"createdAt is recent": true,
+				"User response has required fields": true
+			},
+			"testPassFailCounts": {
+				"Status code is 201": {
+					"pass": 2,
+					"fail": 0
+				},
+				"Response time is less than 2s": {
+					"pass": 2,
+					"fail": 0
+				},
+				"Name matches request body": {
+					"pass": 2,
+					"fail": 0
+				},
+				"Job matches request body": {
+					"pass": 2,
+					"fail": 0
+				},
+				"createdAt is recent": {
+					"pass": 2,
+					"fail": 0
+				},
+				"User response has required fields": {
+					"pass": 2,
+					"fail": 0
+				}
+			},
+			"times": [
+				155,
+				142
+			],
+			"allTests": [
+				{
+					"Status code is 201": true,
+					"Response time is less than 2s": true,
+					"Name matches request body": true,
+					"Job matches request body": true,
+					"createdAt is recent": true,
+					"User response has required fields": true
+				},
+				{
+					"Status code is 201": true,
+					"Response time is less than 2s": true,
+					"Name matches request body": true,
+					"Job matches request body": true,
+					"createdAt is recent": true,
+					"User response has required fields": true
+				}
+			]
+		}
+	],
+	"count": 2,
+	"totalTime": 743,
+	"collection": {
+		"requests": [
+			{
+				"id": "d0bbabf4-1911-4b1c-bb63-c3182258d3ec",
+				"method": "GET"
+			},
+			{
+				"id": "61debdc9-8dd1-4d5e-88b7-eadc933202c5",
+				"method": "POST"
+			}
+		]
+	}
+}
